@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Travel Insurance</title>
+  <meta name="description" content="Find the right travel insurance plan for you" />
+
+  <!-- Bootstrap (allowed) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<!-- ================= HEADER / HERO ================= -->
+<header class="hero-section">
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">logoipsum</a>
+
+      <ul class="navbar-nav ms-auto gap-4" id="mainNav">
+        
+        <li class="nav-item pt-2">Emergency Assistance</li>
+        <li class="nav-item pt-2">Customer Service</li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container hero-content">
+
+    <!-- User avatars -->
+    <div class="avatar-pill">
+  <div class="avatar-wrapper" id="avatarGroup">
+    <img src="assets/images/avatar1.png" class="avatar" alt="user">
+    <img src="assets/images/avatar2.png" class="avatar" alt="user">
+    <img src="assets/images/avatar3.png" class="avatar" alt="user">
+  </div>
+</div>
+
+    <!-- Hover modal -->
+    <div class="hover-modal" id="hoverModal">
+      <strong>GentleMan</strong>
+      <small>3 mo. ago</small>
+      <p>Hi, Hope you are doing well.</p>
+     <span class="reply-count" id="openReplies">6 replies</span>
+    </div>
+
+    <!-- Overlay -->
+<div class="overlay" id="overlay"></div>
+
+<!-- Comment Modal -->
+<div class="comment-modal" id="commentModal">
+  <div class="comment-header">
+    <h6>Comment</h6>
+    <button id="closeModal">&times;</button>
+  </div>
+
+  <div class="comment-body">
+    <div class="comment">
+      <div class="avatar green">K</div>
+      <div>
+        <strong>Kai Shao</strong>
+        <span>3 months ago</span>
+        <p>May I have a question?</p>
+      </div>
+    </div>
+
+    <div class="comment">
+      <div class="avatar yellow">S</div>
+      <div>
+        <strong>Selastin George</strong>
+        <span>3 months ago</span>
+        <p>Sure</p>
+      </div>
+    </div>
+
+    <div class="comment">
+      <div class="avatar green">K</div>
+      <div>
+        <strong>Kai Shao</strong>
+        <span>3 months ago</span>
+        <p>
+          Shall we have some animations with background image in Home page,
+          such as scale transform? or just static?
+        </p>
+      </div>
+    </div>
+
+    <div class="comment">
+      <div class="avatar yellow">S</div>
+      <div>
+        <strong>Selastin George</strong>
+        <span>3 months ago</span>
+        <p>It can be just a static background, no animations required.</p>
+      </div>
+    </div>
+
+    <div class="comment">
+      <div class="avatar gray">G</div>
+      <div>
+        <strong>GentleMan</strong>
+        <span>3 months ago</span>
+        <p>
+          Hi, Selastin. How are you?
+          I'd like to work with you as a sr developer with over 10 years of experience.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="comment-footer">
+    <input type="text" placeholder="Reply" />
+    <button>↑</button>
+  </div>
+</div>
+
+    <!-- Headings -->
+     <div class="hero-center">
+    <p class="hero-subtitle">BREAKING THE LIMITS OF TRADITIONAL TRAVEL INSURANCE</p>
+    <h1 class="hero-title">Find the Right Plan for You</h1>
+
+    <!-- Quote Card -->
+    <div class="quote-card">
+      <div class="trip-toggle">
+        <button class="active">Single Trip</button>
+        <button>Multi Trip</button>
+      </div>
+
+      <label>Where are you travelling?</label>
+      <input type="text" placeholder="Type or choose your destinations">
+
+      <label>When do you leave?</label>
+      <input type="date">
+
+      <label>When do you return?</label>
+      <input type="date">
+
+      <label>Current age of all Travellers?</label>
+      <div class="age-input">
+        <input type="number" value="30">
+        <button>+</button>
+      </div>
+
+      <input type="text" placeholder="Promo Code">
+
+      <button class="quote-btn">GET A QUOTE</button>
+    </div>
+</div>
+  </div>
+</header>
+
+<script src="js/main.js"></script>
+</body>
+</html>

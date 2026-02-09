@@ -1,0 +1,439 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* HERO */
+.hero-section {
+  min-height: 100vh;
+  background: url("../assets/avatar1.png.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+.hero-content {
+  padding-top: 80px;
+  position: relative;
+}
+
+/* AVATARS */
+.avatar-wrapper {
+  display: flex;
+  gap: 8px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* HOVER MODAL */
+.hover-modal {
+  position: absolute;
+  top: 60px;
+  background: #fff;
+  padding: 16px;
+  width: 240px;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.2s ease;
+  pointer-events: auto;
+  z-index: 999;
+}
+
+.hover-modal.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* TEXT */
+.hero-subtitle {
+  margin-top: 40px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.hero-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* QUOTE CARD */
+.quote-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  width: 360px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.quote-card label {
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.quote-card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* TOGGLE */
+.trip-toggle {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.trip-toggle button {
+  flex: 1;
+  border: none;
+  padding: 8px;
+  border-radius: 20px;
+  background: #eee;
+}
+
+.trip-toggle .active {
+  background: #ffc107;
+}
+
+/* AGE */
+.age-input {
+  display: flex;
+  gap: 8px;
+}
+
+.age-input button {
+  background: #ffc107;
+  border: none;
+  padding: 0 14px;
+  border-radius: 8px;
+}
+
+/* CTA */
+.quote-btn {
+  margin-top: 14px;
+  width: 100%;
+  padding: 12px;
+  background: #ffc107;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .quote-card {
+    width: 100%;
+  }
+}
+
+
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.2s ease;
+  z-index: 1000;
+}
+
+.overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Modal */
+.comment-modal {
+  position: fixed;
+  right: 20px;
+  top: 40px;
+  width: 360px;
+  max-height: 80vh;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  transform: translateY(10px);
+  visibility: hidden;
+  transition: 0.2s ease;
+  z-index: 1001;
+}
+
+.comment-modal.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Header */
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.comment-header button {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Body */
+.comment-body {
+  padding: 14px;
+  overflow-y: auto;
+}
+
+/* Comment Item */
+.comment {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.comment span {
+  font-size: 11px;
+  color: #888;
+  margin-left: 6px;
+}
+
+.comment p {
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+
+/* Avatar */
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  color: #fff;
+}
+
+.avatar.green { background: #0a6; }
+.avatar.yellow { background: #f4b400; }
+.avatar.gray { background: #999; }
+
+/* Footer */
+.comment-footer {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid #eee;
+}
+
+.comment-footer input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+}
+
+.comment-footer button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: #007bff;
+  color: #fff;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .comment-modal {
+    right: 10px;
+    left: 10px;
+    width: auto;
+  }
+}
+
+
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Color variants */
+.avatar-green { background: #0a6; }
+.avatar-yellow { background: #f4b400; }
+.avatar-gray { background: #999; }
+.avatar-blue { background: #4285f4; }
+
+
+
+.hero-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* horizontal center */
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* Optional spacing polish */
+.hero-subtitle {
+  max-width: 600px;
+  margin-bottom: 8px;
+}
+
+.hero-title {
+  margin-bottom: 24px;
+}
+
+/* Center the quote card */
+.quote-card {
+  margin: 0 auto;          /* ensures center */
+}
+
+
+.avatar-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  background: #ffffff;
+  border-radius: 999px; /* pill shape */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* AVATAR GROUP */
+.avatar-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+/* INDIVIDUAL AVATAR */
+.avatar-wrapper .avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff; /* separation line */
+  margin-left: -10px;     /* overlap */
+  cursor: pointer;
+}
+
+/* First avatar should not overlap */
+.avatar-wrapper .avatar:first-child {
+  margin-left: 0;
+}
+
+/* NAV ITEM */
+.mega-parent {
+  position: relative;
+}
+
+/* MEGA MENU WRAPPER */
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+
+  background: #fff;
+  padding: 40px 0;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: all 0.25s ease;
+  z-index: 999;
+}
+
+
+/* SHOW ON HOVER */
+.mega-parent:hover .mega-menu {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+
+/* INNER CONTAINER */
+.mega-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 300px 1fr 200px;
+  gap: 40px;
+}
+
+/* LEFT IMAGE */
+.mega-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* CENTER CONTENT */
+.mega-content h4 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.mega-content p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.mega-btn {
+  background: #f5b400;
+  border: none;
+  padding: 10px 22px;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* RIGHT LINKS */
+.mega-links h6 {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.mega-links a {
+  display: block;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.mega-links a:hover {
+  color: #f5b400;
+}
